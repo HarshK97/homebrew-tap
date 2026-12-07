@@ -5,21 +5,21 @@
 class Diffmantic < Formula
   desc "Structural, semantic diff engine powered by Tree-sitter"
   homepage "https://github.com/HarshK97/diffmantic"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/HarshK97/diffmantic/releases/download/v0.18.0/diffmantic_0.18.0_darwin_amd64.tar.gz"
-      sha256 "89cec3cd30bae1568b0ecf11558f450a5afa1d6b935bb96caf64861ccc779f4d"
+      url "https://github.com/HarshK97/diffmantic/releases/download/v0.19.0/diffmantic_0.19.0_darwin_amd64.tar.gz"
+      sha256 "177605628b6a842c54a5d1088b0b138cd79deec4bab4b550f15f28d30ffe5d26"
 
       define_method(:install) do
         bin.install "diffm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/HarshK97/diffmantic/releases/download/v0.18.0/diffmantic_0.18.0_darwin_arm64.tar.gz"
-      sha256 "aeee388a0128fc064740bbe4dad90bd4d8df7d6eaf9b56ffd2acb9216c03c2a4"
+      url "https://github.com/HarshK97/diffmantic/releases/download/v0.19.0/diffmantic_0.19.0_darwin_arm64.tar.gz"
+      sha256 "374b854dd972a4e7f1a34c146739aa0a82a6451a8f2b93e9f1d77de545b27524"
 
       define_method(:install) do
         bin.install "diffm"
@@ -29,15 +29,15 @@ class Diffmantic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/HarshK97/diffmantic/releases/download/v0.18.0/diffmantic_0.18.0_linux_amd64.tar.gz"
-      sha256 "618ce226907cbaa0f312545bceecc140979fcb6d2efbe529e4cd215a8e94641d"
+      url "https://github.com/HarshK97/diffmantic/releases/download/v0.19.0/diffmantic_0.19.0_linux_amd64.tar.gz"
+      sha256 "e088a8fe8429068dd0a2fac9545a74b58ab97a4269e222c756e7ccc068a7d09b"
       define_method(:install) do
         bin.install "diffm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/HarshK97/diffmantic/releases/download/v0.18.0/diffmantic_0.18.0_linux_arm64.tar.gz"
-      sha256 "32c3c39ef4491a4881221510bab618f4bb90ef24e2acfa1169f5f5d5a26033e4"
+      url "https://github.com/HarshK97/diffmantic/releases/download/v0.19.0/diffmantic_0.19.0_linux_arm64.tar.gz"
+      sha256 "2877362e61bea7cce13d49d04de898e91c716464bd62af397c49f71a0ff3736e"
       define_method(:install) do
         bin.install "diffm"
       end
